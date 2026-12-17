@@ -1,12 +1,12 @@
 # 최저가 알림 미니앱 재현 패키지
 
+```text
+https://github.com/jhlee8804/lowest-price-alert-kr 저장소의 README, PROMPT.md, DESIGN.md, BEHAVIOR.md, DATA_MODEL.md, ACCEPTANCE.md와 reference/index.html을 모두 읽고, 내용대로 '최저가 알림' 미니앱을 내 계정에 만들어줘. 제품 목록은 비워 둔 상태로 시작하고, 완성 후 ACCEPTANCE.md 기준으로 검증해서 결과를 알려줘.
+```
+
+위 문장을 복사해 본인의 Muse에게 보내면 됩니다.
+
 다른 Muse 사용자가 자기 계정에 같은 '최저가 알림' 미니앱(스페이스)을 만들 수 있도록 정리한 프롬프트와 디자인·동작 사양입니다. 상용 쇼핑·핀테크 앱 스타일의 밝은 오프화이트 배경, 딥 블루 브랜드 컬러, 흰 카드, 코럴 구매 버튼 디자인을 기준으로 합니다.
-
-## 받는 사람 사용법
-
-본인의 Muse에게 아래 한 문장과 이 저장소 링크를 보내세요.
-
-> 이 GitHub 저장소의 README, PROMPT.md, DESIGN.md, BEHAVIOR.md, DATA_MODEL.md, ACCEPTANCE.md와 reference/index.html을 모두 읽고, 사양대로 '최저가 알림' 미니앱을 내 계정에 만들어줘. 제품 목록은 비워 둔 상태로 시작하고, 완성 후 ACCEPTANCE.md 기준으로 검증해서 결과를 알려줘.
 
 ## 파일 구성
 
