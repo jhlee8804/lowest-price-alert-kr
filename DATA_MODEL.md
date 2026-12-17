@@ -9,6 +9,7 @@
 - `memo` 옵션·수량 메모
 - `targetPrice` 알림 기준가, 없으면 null
 - `status` `active` | `paused` | `purchased`
+- `purchasedAt` 구매함 버튼을 누른 시각, 구매하지 않았으면 null
 - `danawaId`, `danawaUrl`
 - `enuriId`, `enuriUrl`
 - `kakaoId`, `kakaoUrl`

@@ -20,7 +20,7 @@ h2.section{font-size:16px;font-weight:800;margin:28px 0 12px}h2.section span{fon
 .price-row{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-top:16px}.price-label{font-size:12px;font-weight:600;color:var(--dim)}.total{font-size:34px;line-height:1;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.total.deal{color:var(--deal)}.merchant{font-size:14px;margin-top:8px}.merchant b{font-weight:800}.merchant span,.checked{color:var(--dim)}.checked{font-size:12px;color:var(--faint);margin-top:3px}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}.stat{background:var(--surface-sunken);border:1px solid var(--border);border-radius:14px;padding:10px 14px}.stat.green{background:var(--deal-bg);border-color:#bfe6d2}.stat .label{font-size:12px;font-weight:600;color:var(--dim)}.stat .value{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}.diff{background:var(--deal-bg);color:var(--deal-strong);border-radius:999px;padding:2px 7px;font-size:11px}
 .actions{display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:16px;margin-top:16px}.delete{margin-left:auto;background:transparent;color:var(--accent);min-height:40px;border-radius:10px;padding:0 14px;font-size:13px}
-footer{margin-top:32px;padding:0 4px;font-size:12px;color:var(--dim);line-height:1.7}
+.divider{border-top:1px solid var(--border);margin:32px 0 12px;padding-top:20px}.purchased{filter:grayscale(1);opacity:.72}footer{margin-top:32px;padding:0 4px;font-size:12px;color:var(--dim);line-height:1.7}
 </style>
 </head>
 <body>
@@ -56,14 +56,23 @@ footer{margin-top:32px;padding:0 4px;font-size:12px;color:var(--dim);line-height
       <div class="product-head"><div><div class="product-name">예시 제품 A</div><div class="memo">단품, 색상 무관</div></div><span class="badge">기준가 아래 · 검증 완료</span></div>
       <div class="price-row"><div><div class="price-label">현재 최저 총액 · 배송비 포함</div><div class="total deal">19,900원</div><div class="merchant"><b>예시몰</b> <span>상품 16,900원 + 배송 3,000원</span></div><div class="checked">마지막 조회 1. 2. 오전 9:55</div></div><div class="spacer"></div><button class="buy">구매하기 ↗</button></div>
       <div class="stats"><div class="stat"><div class="label">알림 기준가</div><div class="value">21,000원 <span class="diff">1,100원 낮음</span></div></div><div class="stat"><div class="label">역대 최저</div><div class="value">18,500원</div></div></div>
-      <div class="actions"><button class="soft">↻ 이 제품 확인</button><button class="soft">상세보기⌄</button><button class="soft">수정</button><button class="delete">삭제</button></div>
+      <div class="actions"><button class="soft">↻ 새로고침</button><button class="soft">상세보기⌄</button><button class="soft">✓ 구매함</button><button class="soft">수정</button><button class="delete">삭제</button></div>
     </section>
 
     <section class="card">
       <div class="product-head"><div><div class="product-name">예시 제품 B</div><div class="memo">200ml, 1개</div></div><span class="badge neutral">자동 연결 중</span></div>
       <div class="price-row"><div><div class="price-label">현재 최저 총액 · 배송비 포함</div><div class="total">36,200원</div><div class="merchant"><b>예시스토어</b> <span>상품 36,200원 · 배송비 없음</span></div><div class="checked">마지막 조회 1. 2. 오전 9:55</div></div><div class="spacer"></div><button class="buy">구매하기 ↗</button></div>
       <div class="stats"><div class="stat"><div class="label">알림 기준가</div><div class="value">미설정</div></div><div class="stat green"><div class="label">역대 최저</div><div class="value" style="color:var(--deal-strong)">36,200원</div></div></div>
-      <div class="actions"><button class="soft">↻ 이 제품 확인</button><button class="soft">상세보기⌄</button><button class="soft">수정</button><button class="delete">삭제</button></div>
+      <div class="actions"><button class="soft">↻ 새로고침</button><button class="soft">상세보기⌄</button><button class="soft">✓ 구매함</button><button class="soft">수정</button><button class="delete">삭제</button></div>
+    </section>
+  </div>
+
+  <h2 class="section divider">구매한 항목 <span>1</span></h2>
+  <div class="grid products">
+    <section class="card purchased">
+      <div class="product-head"><div><div class="product-name">예시 제품 C</div><div class="memo">구매일 2026. 1. 2.</div></div><span class="badge neutral">구매함</span></div>
+      <div class="price-row"><div><div class="price-label">구매 당시 최저 총액 · 배송비 포함</div><div class="total">24,900원</div><div class="merchant"><b>예시몰</b> <span>상품 21,900원 + 배송 3,000원</span></div></div></div>
+      <div class="actions"><button class="soft">다시 모니터링</button><button class="soft">상세보기⌄</button><button class="soft">수정</button><button class="delete">삭제</button></div>
     </section>
   </div>
 
