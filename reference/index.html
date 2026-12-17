@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>최저가 알림 화면 참고본</title>
+<style>
+:root{color-scheme:light;--bg:#eef5ff;--surface:#fff;--surface-alt:#e8f1ff;--text:#17233b;--dim:#55657d;--border:#d9e7f7;--accent:#e8443a;--deal:#067a52;--deal-bg:#dcf6e8;--warn-bg:#fff1d6;--warn-text:#8a5a00;--radius:18px}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;color:var(--text);background:linear-gradient(180deg,#dceeff 0,#eef5ff 340px,#f6faff 100%) fixed}
+main{max-width:768px;margin:0 auto;padding:20px 16px 40px}.summary{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;padding-bottom:16px}.summary p{margin:0}.small{font-size:12px;color:var(--dim)}.deal{color:var(--deal);font-weight:700}
+button,input{font:inherit;min-height:36px}button{border:0;cursor:pointer}.primary{background:var(--accent);color:#fff;font-weight:700;border-radius:999px;padding:8px 16px;box-shadow:0 4px 14px rgba(232,68,58,.3)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;box-shadow:0 6px 24px rgba(59,130,246,.08);margin-bottom:16px}.card h2{font-size:14px;margin:0 0 12px}.grid{display:grid;gap:8px}@media(min-width:640px){.grid{grid-template-columns:1fr 150px}.card{padding:20px}}
+input{width:100%;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:8px 12px;font-size:16px;color:var(--text)}input:focus{outline:none;border-color:var(--accent)}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{background:var(--surface-alt);border-radius:999px;padding:6px 8px 6px 12px;font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}.chip button{background:none;color:var(--dim);min-height:auto;padding:0 2px}
+.product-head{display:flex;justify-content:space-between;gap:12px}.product-head h2{font-size:16px;margin:0}.badge{border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;background:var(--deal);color:#fff;white-space:nowrap}
+.price-row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-top:14px}.total{font-size:30px;line-height:36px;font-weight:800;font-variant-numeric:tabular-nums;color:var(--deal)}.detail{font-size:14px;color:var(--dim)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}.stat{border-radius:12px;padding:10px 12px}.stat.blue{background:var(--surface-alt)}.stat.green{background:var(--deal-bg)}.stat .label{font-size:12px;color:var(--dim)}.stat .value{font-weight:800;font-variant-numeric:tabular-nums}
+.actions{display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:12px;margin-top:14px}.secondary{background:var(--surface-alt);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700;color:var(--text)}.delete{margin-left:auto;background:none;color:var(--accent);font-size:12px;font-weight:700}
+details{margin-top:10px}summary{font-size:12px;font-weight:700;color:var(--dim);cursor:pointer}.panel{background:var(--bg);border-radius:12px;padding:12px;font-size:12px;margin-top:8px}
+</style>
+</head>
+<body>
+<main>
+  <section class="summary">
+    <div><p>추적 중 <strong>2개</strong> · <span class="deal">기준가 아래 1개</span></p><p class="small">마지막 확인 12. 17. 오전 10:00</p></div>
+    <button class="primary">↻ 지금 확인</button>
+  </section>
+
+  <section class="card">
+    <h2>제품 추가</h2>
+    <div class="grid"><input placeholder="제품명 (예: 예시 제품 대형)"><input placeholder="기준가 원 (선택)" inputmode="numeric"></div>
+    <p class="small">제품명만 등록하면 가격비교 사이트에서 같은 제품을 찾아 자동으로 연결해요.</p>
+    <details><summary>고급 옵션: 사이트 ID 직접 입력 (선택)</summary><div class="panel">다나와 · 에누리 · 카카오 쇼핑하우 · 네이버 ID 입력란이 여기에 들어갑니다.</div></details>
+  </section>
+
+  <section class="card">
+    <h2>◷ 조회 시간</h2>
+    <p class="small">매일 이 시간마다 최저가를 자동으로 확인해요. 원하는 만큼 등록할 수 있어요.</p>
+    <div class="chips"><span class="chip">오전 10:00 <button>×</button></span><span class="chip">오후 10:00 <button>×</button></span></div>
+  </section>
+
+  <section class="card">
+    <div class="product-head"><div><h2>예시 제품 A</h2><div class="small">단품, 색상 무관</div></div><span class="badge">기준가 아래 · 검증 완료</span></div>
+    <div class="price-row"><div><div class="total">20,500원</div><div class="detail">예시몰 · 상품 17,500원 + 배송 3,000원</div><div class="small">마지막 조회 12. 17. 오전 10:00</div></div><button class="primary">구매 링크 ↗</button></div>
+    <div class="stats"><div class="stat blue"><div class="label">알림 기준가</div><div class="value">22,000원 <span class="deal">1,500원 낮음</span></div></div><div class="stat green"><div class="label">역대 최저</div><div class="value">20,500원</div></div></div>
+    <div class="actions"><button class="secondary">↻ 이 제품 확인</button><button class="secondary">상세보기⌄</button><button class="secondary">수정</button><button class="delete">삭제</button></div>
+  </section>
+
+  <p class="small">매일 오전 10:00, 오후 10:00에 자동으로 확인하고, 기준가보다 내려가면 채팅으로 알려드려요.</p>
+</main>
+</body>
+</html>
